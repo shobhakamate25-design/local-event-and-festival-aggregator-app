@@ -1,1 +1,1 @@
-this is my event and festival imformation app
+local event and festival names
